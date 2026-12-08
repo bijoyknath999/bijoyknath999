@@ -57,18 +57,12 @@ More projects are available in my **[GitHub repositories](https://github.com/bij
 
 ## GitHub Activity
 
-<div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=bijoyknath999&show_icons=true&hide_border=true&theme=transparent"
-    height="165"
-    alt="GitHub stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijoyknath999&layout=compact&hide_border=true&theme=transparent"
-    height="165"
-    alt="Top languages"
-  />
-</div>
+Explore my recent work, repositories, and contributions directly on GitHub:
+
+- 📂 [Browse all my repositories](https://github.com/bijoyknath999?tab=repositories)
+- 📈 [View my contribution activity](https://github.com/bijoyknath999)
+
+*GitHub activity and language statistics are available on my GitHub profile. I’ve kept this README free of third-party stats images so the profile remains reliable even when external image services are unavailable.*
 
 ---
 
